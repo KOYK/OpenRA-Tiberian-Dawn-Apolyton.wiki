@@ -1,4 +1,4 @@
-Travis link: https://travis-ci.org/KOYK/OpenRA-Tiberian-Dawn-Apolyton
+ link: https://travis-ci.org/KOYK/OpenRA-Tiberian-Dawn-Apolyton
 
 Getting Started https://github.com/OpenRA/OpenRAModSDK/wiki/Getting-Started
 
