@@ -4,12 +4,13 @@
 
 [Generating Release Installers](https://github.com/OpenRA/OpenRAModSDK/wiki/Generating-Release-Installers)
 
-| Code Needed |
+| Code Needed
 ---------------
-| https://github.com/OpenRA/OpenRA/issues/13705 | 
+| https://github.com/OpenRA/OpenRA/issues/13705
 -------------------------------------------------
-| https://github.com/OpenRA/OpenRA/issues/14397 |
+| https://github.com/OpenRA/OpenRA/issues/14397
 -------------------------------------------------
-| https://github.com/OpenRA/OpenRA/issues/9872 |
+| https://github.com/OpenRA/OpenRA/issues/9872
 -------------------------------------------------
-| https://github.com/OpenRA/OpenRA/issues/10855 |
+| https://github.com/OpenRA/OpenRA/issues/10855
+-------------------------------------------------
