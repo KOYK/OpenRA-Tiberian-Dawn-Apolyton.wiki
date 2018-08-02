@@ -4,7 +4,7 @@
 
 [Generating Release Installers](https://github.com/OpenRA/OpenRAModSDK/wiki/Generating-Release-Installers)
 
-[Updating fork from the original fork] (https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser)
+[Updating fork from the original fork](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser)
 
 | Code Needed
 |---------------
