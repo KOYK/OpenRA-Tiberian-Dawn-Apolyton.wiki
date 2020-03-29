@@ -1,1 +1,1 @@
-[Traits](https://github.com/KOYK/OpenRA-Tiberian-Dawn-Apolyton/blob/master/mods/common/github-wiki/Traits.md)
+[Traits](https://github.com/OpenRA/OpenRA/wiki/Traits)
