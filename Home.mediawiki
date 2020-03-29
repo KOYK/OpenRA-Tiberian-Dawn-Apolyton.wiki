@@ -1,2 +1,2 @@
 
-{{https://github.com/OpenRA/OpenRA/wiki/Traits}}
+{{github.com/OpenRA/OpenRA/wiki/Traits.md}}
