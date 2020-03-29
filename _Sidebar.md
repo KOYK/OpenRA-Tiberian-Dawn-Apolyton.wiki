@@ -1,3 +1,5 @@
+Navigate From Here
+
 [Traits](https://github.com/OpenRA/OpenRA/wiki/Traits)
 
 [Traits (playtest)](https://github.com/OpenRA/OpenRA/wiki/Traits-%28playtest%29)
